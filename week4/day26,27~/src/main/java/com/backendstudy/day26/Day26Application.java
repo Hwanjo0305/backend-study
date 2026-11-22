@@ -6,8 +6,14 @@ import org.springframework.boot.persistence.autoconfigure.EntityScan;
 import org.springframework.data.jpa.repository.config.EnableJpaRepositories;
 
 @SpringBootApplication(scanBasePackages = "com.backendstudy")
-@EntityScan(basePackages = "com.backendstudy.day37")
-@EnableJpaRepositories(basePackages = "com.backendstudy.day38")
+@EntityScan(basePackages = {
+    "com.backendstudy.day37",
+    "com.backendstudy.day40"
+})
+@EnableJpaRepositories(basePackages = {
+    "com.backendstudy.day38",
+    "com.backendstudy.day40"
+})
 public class Day26Application {
 
     public static void main(String[] args) {
