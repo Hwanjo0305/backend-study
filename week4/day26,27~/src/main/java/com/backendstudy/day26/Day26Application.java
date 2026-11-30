@@ -9,12 +9,14 @@ import org.springframework.data.jpa.repository.config.EnableJpaRepositories;
 @EntityScan(basePackages = {
     "com.backendstudy.day37",
     "com.backendstudy.day40",
-    "com.backendstudy.day41"
+    "com.backendstudy.day41",
+    "com.backendstudy.day42"
 })
 @EnableJpaRepositories(basePackages = {
     "com.backendstudy.day38",
     "com.backendstudy.day40",
-    "com.backendstudy.day41"
+    "com.backendstudy.day41",
+    "com.backendstudy.day42"
 })
 public class Day26Application {
 
