@@ -1,9 +1,9 @@
 package com.studyplatform.user.service;
 
-import com.studyplatform.user.entity.User;
-import com.studyplatform.user.repository.UserRepository;
 import com.studyplatform.user.dto.UserCreateRequest;
 import com.studyplatform.user.dto.UserResponse;
+import com.studyplatform.user.entity.User;
+import com.studyplatform.user.repository.UserRepository;
 
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
